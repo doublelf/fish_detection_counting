@@ -1,0 +1,9 @@
+sample_index,frame_number,time_sec,fish_count,fish_count_conf_ge_0.25,elapsed_sec,saved_frame
+1,0,0.0,299,10,4.592,D:\Desktop\chat\opencode\project\fish_detection_counting\results\frames\sample_01_f000000_t0.000s_fish10.png
+2,29,0.968,284,5,2.656,
+3,58,1.935,297,10,2.354,D:\Desktop\chat\opencode\project\fish_detection_counting\results\frames\sample_03_f000058_t1.935s_fish10.png
+4,87,2.903,290,7,3.24,
+5,116,3.871,296,5,1.876,D:\Desktop\chat\opencode\project\fish_detection_counting\results\frames\sample_05_f000116_t3.871s_fish5.png
+6,145,4.838,294,5,1.852,D:\Desktop\chat\opencode\project\fish_detection_counting\results\frames\sample_06_f000145_t4.838s_fish5.png
+7,174,5.806,284,3,2.832,
+8,203,6.773,297,2,2.125,D:\Desktop\chat\opencode\project\fish_detection_counting\results\frames\sample_08_f000203_t6.773s_fish2.png

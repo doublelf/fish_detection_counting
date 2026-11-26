@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.1",
+  "mode": "sampled",
+  "video": {
+    "path": "D:\\Desktop\\chat\\opencode\\project\\fish_detection_counting\\repo\\test-images\\3883897-hd_1920_1080_30fps.mp4",
+    "filename": "3883897-hd_1920_1080_30fps.mp4",
+    "fps": 29.97002997002997,
+    "frame_count": 206,
+    "width": 1920,
+    "height": 1080,
+    "duration_sec": 6.8735333333333335
+  },
+  "sampling": {
+    "mode": "sampled",
+    "interval_note": "official 1s sampling -> every 29 frames",
+    "official_default_time_sample_sec": 1.0,
+    "requested_time_sample_sec": 1.0,
+    "effective_time_sample_sec": 1.0,
+    "every_n_frames": 29,
+    "formula": "int(time_sample_sec * fps), minimum 1",
+    "processed_frames": 8,
+    "first_frame_number": 0,
+    "last_frame_number": 203,
+    "sampling_is_not_tracking": "Counts are per processed frame. The same fish can be counted in multiple frames; this is not a unique fish population count."
+  },
+  "thresholds": {
+    "official_inference": 0.005,
+    "visualization_and_readable_count": 0.25
+  },
+  "model": {
+    "checkpoint": "D:\\Desktop\\chat\\opencode\\project\\fish_detection_counting\\models\\cfd-rf-detr-nano-640-2026.02.02.cp-011.20260706-release.pth",
+    "checkpoint_sha256": "E3EAC301B778E251C3826EAE247CC783E1F2DAB3FD71A18DE92BF3E8999C6F10",
+    "checkpoint_bytes": 122056633,
+    "model_type": "RFDETRNano",
+    "image_size": 640,
+    "class_names": [
+      "fish"
+    ],
+    "optimized_for_inference": false,
+    "device": "cpu",
+    "official_inference_threshold": 0.005,
+    "visualization_threshold": 0.25
+  },
+  "processed_frames": 8,
+  "sampled_frames": 8,
+  "frames_with_fish": 8,
+  "frames_with_fish_ratio": 1.0,
+  "fish_count_mean": 292.625,
+  "fish_count_max": 299,
+  "total_elapsed_sec": 54.517,
+  "mean_elapsed_per_frame_sec": 2.691,
+  "timing": {
+    "model_load_sec": 32.376,
+    "sum_per_frame_sec": 21.527,
+    "total_wall_sec": 54.517,
+    "mean_per_frame_sec": 2.691
+  },
+  "counts_at_official_threshold": {
+    "processed_frames": 8,
+    "sampled_frames": 8,
+    "frames_with_fish": 8,
+    "frames_with_fish_ratio": 1.0,
+    "fish_count_mean": 292.625,
+    "fish_count_max": 299,
+    "total_elapsed_sec": 21.527,
+    "mean_elapsed_per_frame_sec": 2.691
+  },
+  "counts_readable_0.25": {
+    "processed_frames": 8,
+    "sampled_frames": 8,
+    "frames_with_fish": 8,
+    "frames_with_fish_ratio": 1.0,
+    "fish_count_mean": 5.875,
+    "fish_count_max": 10,
+    "total_elapsed_sec": 21.527,
+    "mean_elapsed_per_frame_sec": 2.691
+  },
+  "outputs": {
+    "annotated_video": "D:\\Desktop\\chat\\opencode\\project\\fish_detection_counting\\outputs\\3883897-hd_1920_1080_30fps_annotated.mp4",
+    "counts_csv": "D:\\Desktop\\chat\\opencode\\project\\fish_detection_counting\\results\\video_counts.csv",
+    "sample_frames": [
+      "D:\\Desktop\\chat\\opencode\\project\\fish_detection_counting\\results\\frames\\sample_01_f000000_t0.000s_fish10.png",
+      "D:\\Desktop\\chat\\opencode\\project\\fish_detection_counting\\results\\frames\\sample_03_f000058_t1.935s_fish10.png",
+      "D:\\Desktop\\chat\\opencode\\project\\fish_detection_counting\\results\\frames\\sample_05_f000116_t3.871s_fish5.png",
+      "D:\\Desktop\\chat\\opencode\\project\\fish_detection_counting\\results\\frames\\sample_06_f000145_t4.838s_fish5.png",
+      "D:\\Desktop\\chat\\opencode\\project\\fish_detection_counting\\results\\frames\\sample_08_f000203_t6.773s_fish2.png"
+    ]
+  },
+  "notes": {
+    "single_class": "Only 'fish' exists; no species classification.",
+    "mode": "sampled = official 1-second interval; all = every decoded frame. Both are detection counts, not tracking.",
+    "threshold_caveat": "The official 0.005 threshold is retained as fish_count. At this threshold the 300-query head saturates, so fish_count is a raw detection count, not a usable fish population estimate. fish_count_conf_ge_0.25 is the separately-labelled readable count used for drawn boxes.",
+    "video_count_meaning": "Per-frame detection count, not tracking, not unique fish total."
+  }
+}

@@ -1,0 +1,8 @@
+# Reproducible CPU environment for this Windows machine.
+# PyTorch CPU wheels come from the official PyTorch CPU index.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.9.1+cpu
+torchvision==0.24.1+cpu
+rfdetr==1.12.1
+megadetector-utils==10.0.26
